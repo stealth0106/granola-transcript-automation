@@ -1,0 +1,40 @@
+# Exclude transcript data
+Meeting Transcripts/
+
+# Exclude state file (contains local paths)
+.granola_sync_state.json
+
+# Exclude MCP server (users should clone separately)
+granola-ai-mcp-server/
+
+# Exclude test exports
+test_export/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local configuration
+.env
+.env.local
